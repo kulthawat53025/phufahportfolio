@@ -1,0 +1,176 @@
+:root,
+[data-bs-theme="light"] {
+  /* ปรับสีหลัก (Accent) แนว Christmas โทนแดงอบอุ่นได้ที่ตัวแปรนี้ */
+  --portfolio-accent: #b3322e;
+  --portfolio-accent-hover: color-mix(in srgb, var(--portfolio-accent) 84%, #000000);
+  --portfolio-bg: #fcf8f4;
+  --portfolio-surface: #fffdfb;
+  --portfolio-border: #eadcd5;
+  --portfolio-soft-tint: color-mix(in srgb, var(--portfolio-accent) 8%, transparent);
+
+  --bs-body-bg: var(--portfolio-bg);
+  --bs-body-color: #2c2220;
+  --bs-secondary-color: #6b5b57;
+  --bs-border-color: var(--portfolio-border);
+}
+
+[data-bs-theme="dark"] {
+  /* ปรับสีหลัก (Accent) สำหรับโหมดมืดเพื่อให้ตัวอักษรและปุ่มอ่านชัด */
+  --portfolio-accent: #df645f;
+  --portfolio-accent-hover: color-mix(in srgb, var(--portfolio-accent) 85%, #ffffff);
+  --portfolio-bg: #181312;
+  --portfolio-surface: #231c1b;
+  --portfolio-border: #3c2f2d;
+  --portfolio-soft-tint: color-mix(in srgb, var(--portfolio-accent) 16%, transparent);
+
+  --bs-body-bg: var(--portfolio-bg);
+  --bs-body-color: #f4ece8;
+  --bs-secondary-color: #c2b0ab;
+  --bs-border-color: var(--portfolio-border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* ปรับชื่อฟอนต์ภาษาไทยที่ต้องการได้ที่บรรทัดนี้ */
+  font-family: "Noto Sans Thai", "Sarabun", "Sukhumvit Set", "Leelawadee UI",
+    system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.7;
+  background-image: radial-gradient(
+    circle at top right,
+    var(--portfolio-soft-tint),
+    transparent 42%
+  );
+  background-attachment: fixed;
+}
+
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+.site-header {
+  background-color: var(--portfolio-surface);
+  border-top: 4px solid var(--portfolio-accent);
+}
+
+.brand-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background-color: var(--portfolio-accent);
+  display: inline-block;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--portfolio-accent);
+}
+
+.hero-card,
+.surface-card {
+  background-color: var(--portfolio-surface);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.hero-card {
+  border-left: 5px solid var(--portfolio-accent) !important;
+}
+
+.project-card {
+  border-top: 3px solid var(--portfolio-accent) !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.07);
+}
+
+.contact-card {
+  background: linear-gradient(
+    135deg,
+    var(--portfolio-surface),
+    var(--portfolio-soft-tint)
+  );
+}
+
+.section-eyebrow {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--portfolio-accent);
+}
+
+.section-title {
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 2.75rem;
+  height: 3px;
+  border-radius: 999px;
+  background-color: var(--portfolio-accent);
+}
+
+.btn-accent {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: #ffffff;
+}
+
+.btn-accent:hover,
+.btn-accent:focus-visible {
+  background-color: var(--portfolio-accent-hover);
+  border-color: var(--portfolio-accent-hover);
+  color: #ffffff;
+}
+
+.btn-outline-accent {
+  color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  background-color: transparent;
+}
+
+.btn-outline-accent:hover,
+.btn-outline-accent:focus-visible {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: #ffffff;
+}
+
+.badge-accent {
+  background-color: var(--portfolio-accent);
+  color: #ffffff;
+}
+
+.timeline-item {
+  border-left: 2px solid var(--portfolio-accent);
+  padding-left: 0.85rem;
+}
+
+.interest-pill {
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  border: 1px solid var(--portfolio-accent);
+  background-color: var(--portfolio-soft-tint);
+}
+
+.accent-link {
+  color: var(--portfolio-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.accent-link:hover,
+.accent-link:focus-visible {
+  color: var(--portfolio-accent-hover);
+}
