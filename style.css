@@ -78,6 +78,22 @@ section[id] {
   border-left: 5px solid var(--portfolio-accent) !important;
 }
 
+.hero-photo {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  object-position: center 52%;
+  border: 3px solid var(--portfolio-accent);
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .hero-photo {
+    width: 168px;
+    height: 168px;
+  }
+}
+
 .project-card {
   border-top: 3px solid var(--portfolio-accent) !important;
   overflow-wrap: anywhere;
