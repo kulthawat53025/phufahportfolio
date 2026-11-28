@@ -80,6 +80,7 @@ section[id] {
 
 .project-card {
   border-top: 3px solid var(--portfolio-accent) !important;
+  overflow-wrap: anywhere;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
